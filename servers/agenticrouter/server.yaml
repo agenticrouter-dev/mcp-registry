@@ -1,0 +1,17 @@
+name: agenticrouter
+type: remote
+meta:
+  category: ai
+  tags:
+    - ai-agents
+    - x402
+    - payments
+    - api
+    - remote
+about:
+  title: AgenticRouter
+  description: "x402 router for AI agents: find paid APIs, see the price and pay per call in USDC on Base; with the guarantee a defective answer costs $0."
+  icon: https://agenticrouter.io/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://agenticrouter.io/mcp
